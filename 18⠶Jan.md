@@ -8,3 +8,5 @@
 
 - [x] http://www.lemonde.fr/idees/article/2018/01/18/notre-dame-des-landes-un-atterrissage-maitrise_5243504_3232.html
 - [x] http://lemonde.fr/societe/article/2018/01/17/bioethique-six-mois-de-debats-pour-une-loi_5242901_3224.html
+- [ ] http://lemonde.fr/societe/article/2018/01/18/pma-gpa-et-fin-de-vie-au-menu-des-etats-generaux-de-la-bioethique_5243252_3224.html
+- [ ] http://www.lemonde.fr/idees/article/2018/01/16/on-ne-peut-plus-ignorer-les-enfants-nes-par-gpa_5242580_3232.html
