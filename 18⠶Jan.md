@@ -7,3 +7,4 @@
 ## 18
 
 - [x] http://www.lemonde.fr/idees/article/2018/01/18/notre-dame-des-landes-un-atterrissage-maitrise_5243504_3232.html
+- [x] http://lemonde.fr/societe/article/2018/01/17/bioethique-six-mois-de-debats-pour-une-loi_5242901_3224.html
