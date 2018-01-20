@@ -14,3 +14,5 @@
 ## 19
 
 - [ ] https://techcrunch.com/2018/01/19/frances-digital-minister-mounir-mahjoubi-on-french-startups/
+- [x] http://lemonde.fr/revenu-universel/article/2018/01/19/et-vous-que-feriez-vous-avec-1-000-euros-par-mois-pendant-un-an-une-association-propose-de-tester-le-revenu-de-base_5244274_5070036.html
+- [ ] http://www.lejdd.fr/politique/pourquoi-nous-allons-tester-le-revenu-universel-dans-nos-departements-3502832
