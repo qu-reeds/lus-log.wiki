@@ -24,3 +24,4 @@
 - [ ] http://www.lemonde.fr/afrique/article/2018/01/19/rdc-la-france-confrontee-a-une-campagne-hostile-sur-les-reseaux-sociaux_5244331_3212.html
 - [ ] http://www.numapresse.org/2018/01/20/avancement-du-projet-numapresse/
 - [x] http://lemonde.fr/economie/article/2018/01/20/au-royaume-uni-la-consommation-patine-l-economie-resiste_5244540_3234.html
+- [x] http://binaire.blog.lemonde.fr/2018/01/11/sciences-des-donnees/
