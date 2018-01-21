@@ -18,3 +18,8 @@
 - [ ] http://www.lejdd.fr/politique/pourquoi-nous-allons-tester-le-revenu-universel-dans-nos-departements-3502832
 - [ ] http://www.vie-publique.fr/decouverte-institutions/institutions/collectivites-territoriales/competences-collectivites-territoriales/quoi-consiste-experimentation-legislative.html
 - [ ] http://anicetlepors.blog.lemonde.fr/2012/04/05/le-role-de-letat-et-son-evolution/
+
+## 20
+
+- [ ] http://www.lemonde.fr/afrique/article/2018/01/19/rdc-la-france-confrontee-a-une-campagne-hostile-sur-les-reseaux-sociaux_5244331_3212.html
+- [ ] http://www.numapresse.org/2018/01/20/avancement-du-projet-numapresse/
