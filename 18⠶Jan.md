@@ -25,3 +25,4 @@
 - [ ] http://www.numapresse.org/2018/01/20/avancement-du-projet-numapresse/
 - [x] http://lemonde.fr/economie/article/2018/01/20/au-royaume-uni-la-consommation-patine-l-economie-resiste_5244540_3234.html
 - [x] http://binaire.blog.lemonde.fr/2018/01/11/sciences-des-donnees/
+- [x] http://www.lemonde.fr/idees/article/2018/01/22/face-a-l-hegemonie-numerique-americaine-et-chinoise-paris-et-berlin-doivent-faire-preuve-d-audace_5245060_3232.html
