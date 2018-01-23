@@ -37,3 +37,4 @@
 - [x] https://www.vice.com/fr/article/8gyjy3/legalisation-de-toutes-les-drogues-en-france-291
 - [ ] https://www.numerama.com/tech/320931-comment-la-poste-simagine-en-nouveau-geant-de-la-sante-connectee.html/
 - [ ] https://www.latribune.fr/economie/france/investissement-le-plan-juncker-monte-en-puissance-en-france-765270.html
+- [ ] http://www.lefigaro.fr/langue-francaise/francophonie/2018/01/23/37006-20180123ARTFIG00002-marie-beatrice-levaux-le-francais-peut-redevenir-la-premiere-du-monde.php
