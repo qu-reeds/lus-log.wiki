@@ -36,3 +36,4 @@
 - [x] http://lemonde.fr/societe/article/2018/01/10/soins-funeraires-aux-seropositifs-comment-a-t-on-pu-priver-des-proches-de-leur-deuil_5239803_3224.html
 - [x] https://www.vice.com/fr/article/8gyjy3/legalisation-de-toutes-les-drogues-en-france-291
 - [ ] https://www.numerama.com/tech/320931-comment-la-poste-simagine-en-nouveau-geant-de-la-sante-connectee.html/
+- [ ] https://www.latribune.fr/economie/france/investissement-le-plan-juncker-monte-en-puissance-en-france-765270.html
