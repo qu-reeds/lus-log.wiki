@@ -30,3 +30,8 @@
 
 - [x] http://www.lemonde.fr/idees/article/2018/01/22/face-a-l-hegemonie-numerique-americaine-et-chinoise-paris-et-berlin-doivent-faire-preuve-d-audace_5245060_3232.html
 - [x] https://www.lesechos.fr/tech-medias/hightech/0301180439447-bourse-le-geant-chinois-tencent-a-depasse-facebook-2146563.php
+
+## 23
+
+- [x] http://lemonde.fr/societe/article/2018/01/10/soins-funeraires-aux-seropositifs-comment-a-t-on-pu-priver-des-proches-de-leur-deuil_5239803_3224.html
+- [x] https://www.vice.com/fr/article/8gyjy3/legalisation-de-toutes-les-drogues-en-france-291
