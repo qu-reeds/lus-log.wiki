@@ -40,3 +40,7 @@
 - [ ] http://www.lefigaro.fr/langue-francaise/francophonie/2018/01/23/37006-20180123ARTFIG00002-marie-beatrice-levaux-le-francais-peut-redevenir-la-premiere-du-monde.php
 - [x] https://www.lesechos.fr/tech-medias/hightech/0301197347687-facebook-recrute-un-francais-a-la-tete-de-sa-division-intelligence-artificielle-2147477.php
 - [ ] https://www.latribune.fr/economie/france/sommet-de-versailles-pour-macron-la-finance-n-est-plus-l-ennemie-765692.html
+
+## 25
+
+- [x] https://www.franceinter.fr/emissions/c-est-deja-demain/c-est-deja-demain-24-janvier-2018
