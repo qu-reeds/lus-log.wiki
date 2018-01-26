@@ -44,3 +44,7 @@
 ## 25
 
 - [x] https://www.franceinter.fr/emissions/c-est-deja-demain/c-est-deja-demain-24-janvier-2018
+
+## 26
+
+- [x] www.lemonde.fr/pixels/article/2018/01/23/que-sait-reellement-faire-sophia-le-robot-dont-l-intelligence-est-contestee_5245841_4408996.html
