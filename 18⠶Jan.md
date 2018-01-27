@@ -48,3 +48,14 @@
 ## 26
 
 - [x] www.lemonde.fr/pixels/article/2018/01/23/que-sait-reellement-faire-sophia-le-robot-dont-l-intelligence-est-contestee_5245841_4408996.html
+- [x] http://lemonde.fr/politique/article/2018/01/26/agnes-buzyn-il-faut-preserver-les-moyens-de-la-psychiatrie_5247385_823448.html
+- [ ] https://www.nouvelobs.com/economie/20180123.OBS1103/facebook-10-millions-d-euros-investis-en-france-et-combien-d-impots-economises.html
+- [ ] http://lemonde.fr/economie/article/2018/01/26/a-davos-les-francais-savourent-la-fin-du-french-bashing_5247562_3234.html
+- [ ] http://lemonde.fr/afrique/article/2018/01/26/l-union-africaine-doit-etre-plus-audacieuse_5247841_3212.html
+- [ ] http://mobile.lemonde.fr/politique/article/2018/01/26/macron-en-auvergne-il-vient-faire-son-beau_5247477_823448.html
+- [ ] http://lemonde.fr/politique/article/2018/01/26/marine-le-pen-il-n-y-a-pas-de-changement-de-ligne-au-fn_5247249_823448.html
+- [ ] http://lemonde.fr/politique/video/2018/01/25/vous-pourriez-etre-ma-mere-un-depute-epingle-pour-son-sexisme-a-l-assemblee-nationale_5246968_823448.html
+- [ ] http://lemonde.fr/robotique/video/2018/01/26/un-robot-mou-pour-visiter-le-corps-humain_5247681_4620106.html
+- [ ] http://lemonde.fr/campus/article/2018/01/23/les-eleves-des-grandes-ecoles-veulent-un-emploi-pour-etre-utiles-et-servir-l-interet-general_5245636_4401467.html
+- [ ] http://lemonde.fr/economie/article/2018/01/26/le-marche-des-smartphones-recule-pour-la-premiere-fois-en-chine_5247814_3234.html
+- [ ] http://lemonde.fr/international/article/2018/01/26/l-amerique-d-abord-mais-pas-l-amerique-seule-promet-donald-trump-a-davos_5247742_3210.html
