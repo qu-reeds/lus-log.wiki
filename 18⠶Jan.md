@@ -60,3 +60,4 @@
 - [ ] http://lemonde.fr/economie/article/2018/01/26/le-marche-des-smartphones-recule-pour-la-premiere-fois-en-chine_5247814_3234.html
 - [ ] http://lemonde.fr/international/article/2018/01/26/l-amerique-d-abord-mais-pas-l-amerique-seule-promet-donald-trump-a-davos_5247742_3210.html
 - [ ] http://planet-vie.ens.fr/article/2490/neurogenese-adulte-mammiferes
+- [ ] https://www.frenchweb.fr/faut-il-vraiment-une-loi-contre-les-fake-news/314137
