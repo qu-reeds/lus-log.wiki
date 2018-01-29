@@ -65,3 +65,6 @@
 
 - [ ] https://www.frenchweb.fr/faut-il-vraiment-une-loi-contre-les-fake-news/314137
 - [ ] http://www.lemonde.fr/economie/article/2018/01/26/et-si-chacun-vendait-ses-donnees-personnelles-sur-internet_5247706_3234.html
+- [ ] http://www.20minutes.fr/high-tech/2210071-20180127-gaspard-koenig-citoyen-aujourdhui-depossede-valeur-donnees-personnelles
+- [ ] https://fr.wikipedia.org/wiki/Gaspard_Koenig
+- [ ] https://twitter.com/AntonioCasilli/status/957233202971791361
