@@ -72,3 +72,7 @@
 - [ ] http://www.20minutes.fr/high-tech/2210071-20180127-gaspard-koenig-citoyen-aujourdhui-depossede-valeur-donnees-personnelles
 - [ ] https://fr.wikipedia.org/wiki/Gaspard_Koenig
 - [ ] https://twitter.com/AntonioCasilli/status/957233202971791361
+
+## 30
+
+- [ ] http://maisouvaleweb.fr/revendre-ses-donnees-personnelles-la-fausse-bonne-idee/
