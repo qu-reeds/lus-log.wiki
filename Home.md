@@ -11,3 +11,4 @@
 - [`web`](https://github.com/qu-reeds/web-log/wiki/) (Web links)
 - [`bio`](https://github.com/qu-reeds/bio-log/wiki/) (Bioscience)
 - [`inf`](https://github.com/qu-reeds/inf-log/wiki/) (News outlets)
+- [`vid`](https://github.com/qu-reeds/vid-log/wiki/) (Videos)
