@@ -9,3 +9,4 @@
 - [ ] http://www.lejdd.fr/societe/education/exclusif-21-propositions-pour-redonner-le-gout-des-maths-3564125
 - [ ] https://cdonnees.com/2018/02/03/lusage-du-data-mining-pour-ameliorer-le-service-public-etude-experimentale-a-la-bibliotheque-de-turku-finlande/
 - [ ] https://informations.handicap.fr/art-autisme-ecrans-pelloux-fake-news-853-10537.php
+- [ ] https://www.usine-digitale.fr/article/qwant-l-anti-google-francais-jouera-quitte-ou-double-en-2018.N643093
