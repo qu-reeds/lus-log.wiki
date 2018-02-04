@@ -3,3 +3,7 @@
 - [ ] http://ici.radio-canada.ca/nouvelle/1081709/technologie-montreal-saint-urbain-intelligence-artificielle
 - [ ] http://lemonde.fr/emmanuel-macron/article/2018/02/02/emmanuel-macron-et-le-monde-paien-de-l-olympe_5250836_5008430.html
 - [ ] https://twitter.com/babgi/status/959769000166248448/
+
+## 4
+
+- [ ] http://www.lejdd.fr/societe/education/exclusif-21-propositions-pour-redonner-le-gout-des-maths-3564125
