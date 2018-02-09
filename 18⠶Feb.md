@@ -11,3 +11,8 @@
 - [ ] https://informations.handicap.fr/art-autisme-ecrans-pelloux-fake-news-853-10537.php
 - [ ] https://www.usine-digitale.fr/article/qwant-l-anti-google-francais-jouera-quitte-ou-double-en-2018.N643093
 - [ ] https://usbeketrica.com/article/la-machine-n-a-pas-la-moindre-idee-de-la-complexite-du-langage
+
+## 8
+
+- [ ] http://lemonde.fr/idees/article/2018/02/07/en-identifiant-ce-qui-nous-differencie-du-robot-on-est-plus-que-jamais-conduit-a-miser-sur-le-capital-humain_5253022_3232.html
+- [ ] http://lemonde.fr/idees/article/2018/02/06/il-faut-interdire-la-collecte-de-donnees-personnelles-en-ligne_5252605_3232.html
