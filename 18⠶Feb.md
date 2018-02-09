@@ -22,3 +22,4 @@
 - [ ] http://www.archimag.com/univers-data/2018/02/08/opendatafrance-lancement-observatoire-open-data-territorial
 - [ ] https://twitter.com/FCazals/status/961832609524273152
 - [ ] http://lemonde.fr/idees/article/2017/10/10/la-derive-guerriere-du-politique-face-au-terrorisme_5198869_3232.html
+- [ ] https://slate.fr/story/157444/chine-police-lunettes-intelligentes-reconnaissance-faciale
