@@ -19,8 +19,9 @@
 
 ## 9
 
-- [ ] http://www.archimag.com/univers-data/2018/02/08/opendatafrance-lancement-observatoire-open-data-territorial
-- [ ] https://twitter.com/FCazals/status/961832609524273152
-- [ ] http://lemonde.fr/idees/article/2017/10/10/la-derive-guerriere-du-politique-face-au-terrorisme_5198869_3232.html
-- [ ] https://slate.fr/story/157444/chine-police-lunettes-intelligentes-reconnaissance-faciale
-- [ ] http://www.archimag.com/demat-cloud/2018/02/07/e-administration-objectif-plus-facile-à-dire-qu-à-atteindre
+- [x] http://www.archimag.com/univers-data/2018/02/08/opendatafrance-lancement-observatoire-open-data-territorial
+- [x] https://twitter.com/FCazals/status/961832609524273152
+- [x] http://lemonde.fr/idees/article/2017/10/10/la-derive-guerriere-du-politique-face-au-terrorisme_5198869_3232.html
+- [x] https://slate.fr/story/157444/chine-police-lunettes-intelligentes-reconnaissance-faciale
+- [x] http://www.archimag.com/demat-cloud/2018/02/07/e-administration-objectif-plus-facile-à-dire-qu-à-atteindre
+- [x] http://www.legorafi.fr/2017/02/09/hamon-les-fans-de-jul-ne-seront-pas-eligibles-au-revenu-universel/
