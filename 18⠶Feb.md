@@ -34,3 +34,8 @@
 - [ ] www.lemonde.fr/politique/article/2018/02/10/laurent-wauquiez-detourne-la-droite-du-liberalisme_5254669_823448.html
 - [ ] https://www.lesechos.fr/week-end/business-story/enquetes/0301265368277-instagram-la-plus-grande-vitrine-du-monde-2152003.php#
 - [ ] http://www.lefigaro.fr/vox/societe/2018/02/10/31003-20180210ARTFIG00076-elisabeth-levy-sur-les-reseaux-sociaux-c-est-la-meute-qui-juge-et-obtient-la-mort-sociale-du-8216coupable.php
+
+## 11
+
+- [ ] https://www.lesechos.fr/amp/59/2152359.php
+- [ ] http://lemonde.fr/politique/article/2018/02/10/l-entreprise-de-seduction-d-edouard-philippe-aux-emirats_5254962_823448.html
