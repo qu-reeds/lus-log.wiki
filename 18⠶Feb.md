@@ -39,3 +39,4 @@
 
 - [ ] https://www.lesechos.fr/amp/59/2152359.php
 - [ ] http://lemonde.fr/politique/article/2018/02/10/l-entreprise-de-seduction-d-edouard-philippe-aux-emirats_5254962_823448.html
+- [ ] https://www.diploweb.com/L-intelligence-artificielle-peut-elle-nous-gouverner.html
