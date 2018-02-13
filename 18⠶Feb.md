@@ -44,3 +44,6 @@
 ## 13
 
 - [ ] http://www.lemonde.fr/idees/article/2016/06/24/la-souverainete-numerique-passe-par-le-logiciel-libre_4957781_3232.html
+- [ ] [Projet de loi relatif à la protection des données personnelles](http://www.justice.gouv.fr/la-garde-des-sceaux-10016/projet-de-loi-relatif-a-la-protection-des-donnees-personnelles-31094.html)
+- [ ] [L'Assemblée nationale adopte très largement le projet de loi sur la protection des données personnelles](http://www.nouvelobs.com/politique/20180213.AFP6216/l-assemblee-nationale-adopte-tres-largement-le-projet-de-loi-sur-la-protection-des-donnees-personnelles.html)
+- [ ] [La majorité numérique fixée à 15 ans par l'Assemblée nationale](http://www.ledauphine.com/france-monde/2018/02/13/la-majorite-numerique-fixee-a-15-ans-par-l-assemblee-nationale)
