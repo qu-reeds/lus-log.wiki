@@ -49,3 +49,4 @@
 - [ ] [La majorité numérique fixée à 15 ans par l'Assemblée nationale](http://www.ledauphine.com/france-monde/2018/02/13/la-majorite-numerique-fixee-a-15-ans-par-l-assemblee-nationale)
 - https://siecledigital.fr/2018/02/02/seeing-ai-oeil-microsoft/
 - https://siecledigital.fr/2018/02/12/tesla-se-confie-sur-son-idee-de-voiture-autonome-qui-voyagerait-dun-ocean-lautre/
+- http://lactualite.com/monde/2017/12/08/international-la-techno-pour-sauver-le-monde/
