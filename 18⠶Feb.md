@@ -50,3 +50,8 @@
 - https://siecledigital.fr/2018/02/02/seeing-ai-oeil-microsoft/
 - https://siecledigital.fr/2018/02/12/tesla-se-confie-sur-son-idee-de-voiture-autonome-qui-voyagerait-dun-ocean-lautre/
 - http://lactualite.com/monde/2017/12/08/international-la-techno-pour-sauver-le-monde/
+
+## 14
+
+- https://www.ofce.sciences-po.fr/pdf/pbrief/2018/pbrief31.pdf
+- https://cedricvillani.org/breve-rencontre-in-memoriam-john-nash/
