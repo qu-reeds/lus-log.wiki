@@ -47,11 +47,15 @@
 - [ ] [Projet de loi relatif à la protection des données personnelles](http://www.justice.gouv.fr/la-garde-des-sceaux-10016/projet-de-loi-relatif-a-la-protection-des-donnees-personnelles-31094.html)
 - [ ] [L'Assemblée nationale adopte très largement le projet de loi sur la protection des données personnelles](http://www.nouvelobs.com/politique/20180213.AFP6216/l-assemblee-nationale-adopte-tres-largement-le-projet-de-loi-sur-la-protection-des-donnees-personnelles.html)
 - [ ] [La majorité numérique fixée à 15 ans par l'Assemblée nationale](http://www.ledauphine.com/france-monde/2018/02/13/la-majorite-numerique-fixee-a-15-ans-par-l-assemblee-nationale)
-- https://siecledigital.fr/2018/02/02/seeing-ai-oeil-microsoft/
-- https://siecledigital.fr/2018/02/12/tesla-se-confie-sur-son-idee-de-voiture-autonome-qui-voyagerait-dun-ocean-lautre/
-- http://lactualite.com/monde/2017/12/08/international-la-techno-pour-sauver-le-monde/
+- [ ]  https://siecledigital.fr/2018/02/02/seeing-ai-oeil-microsoft/
+- [ ]  https://siecledigital.fr/2018/02/12/tesla-se-confie-sur-son-idee-de-voiture-autonome-qui-voyagerait-dun-ocean-lautre/
+- [ ]  http://lactualite.com/monde/2017/12/08/international-la-techno-pour-sauver-le-monde/
 
 ## 14
 
-- https://www.ofce.sciences-po.fr/pdf/pbrief/2018/pbrief31.pdf
-- https://cedricvillani.org/breve-rencontre-in-memoriam-john-nash/
+- [ ]  https://www.ofce.sciences-po.fr/pdf/pbrief/2018/pbrief31.pdf
+- [ ] https://cedricvillani.org/breve-rencontre-in-memoriam-john-nash/
+
+## 18
+
+- [x] https://www.nouveau-magazine-litteraire.com/idees/intelligence-artificielle-bernard-stiegler-humain-nouvelles-technologies
