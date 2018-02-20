@@ -59,3 +59,8 @@
 ## 18
 
 - [x] https://www.nouveau-magazine-litteraire.com/idees/intelligence-artificielle-bernard-stiegler-humain-nouvelles-technologies
+
+## 20
+
+- [ ] https://blog.lukaszolejnik.com/highlights-of-french-cybersecurity-strategy/
+- [ ] http://www.sgdsn.gouv.fr/uploads/2018/02/20180206-np-revue-cyber-public-v3.3-publication.pdf
