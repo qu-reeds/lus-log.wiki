@@ -64,3 +64,4 @@
 
 - [ ] https://blog.lukaszolejnik.com/highlights-of-french-cybersecurity-strategy/
 - [ ] http://www.sgdsn.gouv.fr/uploads/2018/02/20180206-np-revue-cyber-public-v3.3-publication.pdf
+- [ ] https://www.lesechos.fr/tech-medias/hightech/0301302797430-mariya-gabriel-il-faut-doubler-le-budget-europeen-du-numerique-2154857.php
